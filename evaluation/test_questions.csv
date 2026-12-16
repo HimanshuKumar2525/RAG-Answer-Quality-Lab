@@ -1,0 +1,7 @@
+
+question_id,question,expected_source_file,expected_evidence_or_answer,notes
+Q001,What is AI-driven inventory management?,01_AI-DRIVEN AUTOMATED INVENTORY MANAGEMENT USING PYTHON.pdf,AI-based inventory tracking and stock management,Inventory
+Q002,How does automated inventory management help businesses?,01_AI-DRIVEN AUTOMATED INVENTORY MANAGEMENT USING PYTHON.pdf,Improved efficiency and reduced manual work,Business benefits
+Q003,What is stock market prediction using LSTM?,02_An LSTM-Based Approach to Stock Market Prediction Using Python.pdf,LSTM-based stock market forecasting,Stock prediction
+Q004,How does LSTM learn patterns in stock data?,02_An LSTM-Based Approach to Stock Market Prediction Using Python.pdf,LSTM learns from sequential time-series data,LSTM
+Q005,How many days ahead does the LSTM model forecast stock prices?,02_An LSTM-Based Approach to Stock Market Prediction Using Python.pdf,The model forecasts stock prices for the next 30 days,LSTM forecasting

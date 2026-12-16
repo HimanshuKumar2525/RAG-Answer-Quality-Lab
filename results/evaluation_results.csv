@@ -1,0 +1,172 @@
+question_id,question,answer,expected_source_file,retrieved_sources
+Q001,What is AI-driven inventory management?,"ment solution because it is built for scalability and cloud deployment on platforms 
+like Digital Ocean or Render. The solution improves overall supply chain performance, lowers costs, and 
+increases operational efficiency by automating stock monitoring, creating sales and inventory reports, and 
+sending out timely notifications. This study emphasizes how crucial it is to include automation and artificial 
+intelligence (AI) into inventory management in order to increase precision, productivity,
+Source: 01_AI-DRIVEN AUTOMATED INVENTORY MANAGEMENT USING PYTHON.pdf, Page: 1
+
+@International Research Journal of Modernization in Engineering, Technology and Science 
+[8205] 
+AI-DRIVEN AUTOMATED INVENTORY MANAGEMENT USING PYTHON:-
+REAL-TIME TRACKING, FORECASTING, AND SMART RESTOCKING 
+Himanshu Kumar*1, Gautam Kumar Jha*2, Ms. Barkha Nandwana*3 
+*1,2Student, Department Of Computer Science & Applications (PG) Sharda University, Greater Noida, 
+Uttar Pradesh, India. 
+*3Assistant Prof., Department Of Computer Science & Applications(PG) Sharda University, Greater 
+No
+Source: 01_AI-DRIVEN AUTOMATED INVENTORY MANAGEMENT USING PYTHON.pdf, Page: 1
+
+automated inventory management system based on Python and going over the outcomes of its 
+implementation, this paper expands on existing research. For companies of all sizes, the suggested method 
+seeks to increase supply chain management, save operating expenses, and improve inventory accuracy. 
+A. Inventory Management Automation 
+1. The advantages of AI-driven stock management when discussing the function of automation in 
+contemporary inventory systems. [1] 
+2. The impact of IoT integration i
+Source: 01_AI-DRIVEN AUTOMATED INVENTORY MANAGEMENT USING PYTHON.pdf, Page: 2",01_AI-DRIVEN AUTOMATED INVENTORY MANAGEMENT USING PYTHON.pdf,"01_AI-DRIVEN AUTOMATED INVENTORY MANAGEMENT USING PYTHON.pdf, 01_AI-DRIVEN AUTOMATED INVENTORY MANAGEMENT USING PYTHON.pdf, 01_AI-DRIVEN AUTOMATED INVENTORY MANAGEMENT USING PYTHON.pdf"
+Q002,How does automated inventory management help businesses?,"automated inventory management system based on Python and going over the outcomes of its 
+implementation, this paper expands on existing research. For companies of all sizes, the suggested method 
+seeks to increase supply chain management, save operating expenses, and improve inventory accuracy. 
+A. Inventory Management Automation 
+1. The advantages of AI-driven stock management when discussing the function of automation in 
+contemporary inventory systems. [1] 
+2. The impact of IoT integration i
+Source: 01_AI-DRIVEN AUTOMATED INVENTORY MANAGEMENT USING PYTHON.pdf, Page: 2
+
+n effectiveness. Specifically tailored for small and medium-sized businesses (SMEs), this solution is 
+scalable and can be deployed in the cloud on platforms. This study examines current methods for inventory 
+management, offers a process for creating an automated system using Python, and talks about the outcomes of 
+its deployment. The suggested method seeks to give firms a real-time, data-driven approach to inventory 
+management while also improving inventory accuracy and lowering operating ex
+Source: 01_AI-DRIVEN AUTOMATED INVENTORY MANAGEMENT USING PYTHON.pdf, Page: 1
+
+@International Research Journal of Modernization in Engineering, Technology and Science 
+[8205] 
+AI-DRIVEN AUTOMATED INVENTORY MANAGEMENT USING PYTHON:-
+REAL-TIME TRACKING, FORECASTING, AND SMART RESTOCKING 
+Himanshu Kumar*1, Gautam Kumar Jha*2, Ms. Barkha Nandwana*3 
+*1,2Student, Department Of Computer Science & Applications (PG) Sharda University, Greater Noida, 
+Uttar Pradesh, India. 
+*3Assistant Prof., Department Of Computer Science & Applications(PG) Sharda University, Greater 
+No
+Source: 01_AI-DRIVEN AUTOMATED INVENTORY MANAGEMENT USING PYTHON.pdf, Page: 1",01_AI-DRIVEN AUTOMATED INVENTORY MANAGEMENT USING PYTHON.pdf,"01_AI-DRIVEN AUTOMATED INVENTORY MANAGEMENT USING PYTHON.pdf, 01_AI-DRIVEN AUTOMATED INVENTORY MANAGEMENT USING PYTHON.pdf, 01_AI-DRIVEN AUTOMATED INVENTORY MANAGEMENT USING PYTHON.pdf"
+Q003,What is stock market prediction using LSTM?,"rain and test the models. To investigate 
+the LSTM's performance compared to other neural network 
+models.to create an interactive, responsive user interface for 
+stock prediction. The algorithm's accuracy will be evaluated 
+based on actual data of Indian stock market. 
+III. LITERATURE SURVEY 
+In the finance world, V Kranti Sai Reddy to 
+introduce [1] stock trading stands as one of the 
+pivotal activities, wherein stock market prediction 
+plays a crucial role in determining the future value 
+of
+Source: 02_An LSTM-Based Approach to Stock Market Prediction Using Python.pdf, Page: 1
+
+ecause it can effectively capture long-
+term dependencies in data, thereby enhancing 
+prediction accuracy. LSTM's ability to learn from 
+past information makes it well-suited for the 
+dynamic and complex nature of stock market data.  
+Following model training, its accuracy will be 
+assessed using test data. Subsequently, the model 
+will forecast stock prices for the next 30 days 
+based on the learned patterns and dependencies. 
+ 
+An introduce a Stock Market Prediction Using 
+LSTM Recurrent Neura
+Source: 02_An LSTM-Based Approach to Stock Market Prediction Using Python.pdf, Page: 2
+
+VI.  RESULTS 
+To evaluate the predictive capabilities of the LSTM-based 
+stock prediction model both unknown datasets were used 
+after the model was trained using historical stock data.  The 
+results indicated that the model successfully learned time-
+series patterns and made reasonably accurate predicted 
+future stock values.  With the selected stock symbols, the 
+application generated real-time and predicted price charts 
+and displayed accuracy numbers based on accepted 
+evaluation algor
+Source: 02_An LSTM-Based Approach to Stock Market Prediction Using Python.pdf, Page: 7",02_An LSTM-Based Approach to Stock Market Prediction Using Python.pdf,"02_An LSTM-Based Approach to Stock Market Prediction Using Python.pdf, 02_An LSTM-Based Approach to Stock Market Prediction Using Python.pdf, 02_An LSTM-Based Approach to Stock Market Prediction Using Python.pdf"
+Q004,How does LSTM learn patterns in stock data?,"ecause it can effectively capture long-
+term dependencies in data, thereby enhancing 
+prediction accuracy. LSTM's ability to learn from 
+past information makes it well-suited for the 
+dynamic and complex nature of stock market data.  
+Following model training, its accuracy will be 
+assessed using test data. Subsequently, the model 
+will forecast stock prices for the next 30 days 
+based on the learned patterns and dependencies. 
+ 
+An introduce a Stock Market Prediction Using 
+LSTM Recurrent Neura
+Source: 02_An LSTM-Based Approach to Stock Market Prediction Using Python.pdf, Page: 2
+
+VI.  RESULTS 
+To evaluate the predictive capabilities of the LSTM-based 
+stock prediction model both unknown datasets were used 
+after the model was trained using historical stock data.  The 
+results indicated that the model successfully learned time-
+series patterns and made reasonably accurate predicted 
+future stock values.  With the selected stock symbols, the 
+application generated real-time and predicted price charts 
+and displayed accuracy numbers based on accepted 
+evaluation algor
+Source: 02_An LSTM-Based Approach to Stock Market Prediction Using Python.pdf, Page: 7
+
+rk (ANN), 
+Price-Earnings Ratio (P/E Ratio), Simple Moving 
+Average (SMA), Price Rate of Change (PROC). 
+ 
+Recent study has demonstrated the Stock Market 
+Prediction Using LSTM due to their ability to 
+capture long-term dependencies is sequential data. 
+Isha Venikar et al [6]. This proposes a model 
+utilizing Long Short-Term Memory (LSTM) for 
+predicting stock prices based on historical data. 
+Stacked LSTM architecture is chosen for 
+prediction because it can effectively capture long-
+term depen
+Source: 02_An LSTM-Based Approach to Stock Market Prediction Using Python.pdf, Page: 2",02_An LSTM-Based Approach to Stock Market Prediction Using Python.pdf,"02_An LSTM-Based Approach to Stock Market Prediction Using Python.pdf, 02_An LSTM-Based Approach to Stock Market Prediction Using Python.pdf, 02_An LSTM-Based Approach to Stock Market Prediction Using Python.pdf"
+Q005,How many days ahead does the LSTM model forecast stock prices?,"layer LSTM models offer superior fit and higher 
+prediction accuracy compared to multilayer LSTM 
+models. 
+ 
+This analysis underscores the importance of 
+leveraging appropriate machine learning 
+techniques and evaluation metrics to achieve 
+optimal performance in stock price prediction 
+models. 
+IV. REQUIREMENT AND ANALYSIS   
+A. Problem Definition: 
+Forecasting stock prices predicting its demanding and lot of 
+time and efforts. We create this project, "" Stock Price 
+Prediction,"" is designed si
+Source: 02_An LSTM-Based Approach to Stock Market Prediction Using Python.pdf, Page: 3
+
+VI.  RESULTS 
+To evaluate the predictive capabilities of the LSTM-based 
+stock prediction model both unknown datasets were used 
+after the model was trained using historical stock data.  The 
+results indicated that the model successfully learned time-
+series patterns and made reasonably accurate predicted 
+future stock values.  With the selected stock symbols, the 
+application generated real-time and predicted price charts 
+and displayed accuracy numbers based on accepted 
+evaluation algor
+Source: 02_An LSTM-Based Approach to Stock Market Prediction Using Python.pdf, Page: 7
+
+ecause it can effectively capture long-
+term dependencies in data, thereby enhancing 
+prediction accuracy. LSTM's ability to learn from 
+past information makes it well-suited for the 
+dynamic and complex nature of stock market data.  
+Following model training, its accuracy will be 
+assessed using test data. Subsequently, the model 
+will forecast stock prices for the next 30 days 
+based on the learned patterns and dependencies. 
+ 
+An introduce a Stock Market Prediction Using 
+LSTM Recurrent Neura
+Source: 02_An LSTM-Based Approach to Stock Market Prediction Using Python.pdf, Page: 2",02_An LSTM-Based Approach to Stock Market Prediction Using Python.pdf,"02_An LSTM-Based Approach to Stock Market Prediction Using Python.pdf, 02_An LSTM-Based Approach to Stock Market Prediction Using Python.pdf, 02_An LSTM-Based Approach to Stock Market Prediction Using Python.pdf"
