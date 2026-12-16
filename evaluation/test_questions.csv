@@ -1,7 +1,26 @@
 
-question_id,question,expected_source_file,expected_evidence_or_answer,notes
-Q001,What is AI-driven inventory management?,01_AI-DRIVEN AUTOMATED INVENTORY MANAGEMENT USING PYTHON.pdf,AI-based inventory tracking and stock management,Inventory
-Q002,How does automated inventory management help businesses?,01_AI-DRIVEN AUTOMATED INVENTORY MANAGEMENT USING PYTHON.pdf,Improved efficiency and reduced manual work,Business benefits
-Q003,What is stock market prediction using LSTM?,02_An LSTM-Based Approach to Stock Market Prediction Using Python.pdf,LSTM-based stock market forecasting,Stock prediction
-Q004,How does LSTM learn patterns in stock data?,02_An LSTM-Based Approach to Stock Market Prediction Using Python.pdf,LSTM learns from sequential time-series data,LSTM
-Q005,How many days ahead does the LSTM model forecast stock prices?,02_An LSTM-Based Approach to Stock Market Prediction Using Python.pdf,The model forecasts stock prices for the next 30 days,LSTM forecasting
+question_id,question,expected_source_file
+Q001,What is AI-driven inventory management?,01_AI-DRIVEN AUTOMATED INVENTORY MANAGEMENT USING PYTHON.pdf
+Q002,How does automated inventory management help businesses?,01_AI-DRIVEN AUTOMATED INVENTORY MANAGEMENT USING PYTHON.pdf
+Q003,What is stock market prediction using LSTM?,02_An LSTM-Based Approach to Stock Market Prediction Using Python.pdf
+Q004,How does LSTM learn patterns in stock data?,02_An LSTM-Based Approach to Stock Market Prediction Using Python.pdf
+Q005,How are artificial neural networks used to estimate nuclear energy states?,03_Nuclear physics aur ANN.pdf
+Q006,What methods are used for machine learning approaches in real estate price forecasting?,04_Machine Learning Approaches For Real Estate Price Forecasting.pdf
+Q007,What are the fundamental concepts of Python programming?,05_Python_Programming_Fundamentals.pdf
+Q008,What are relational databases and how does SQL work with them?,06_SQL_and_Relational_Databases.pdf
+Q009,What are the main steps involved in data cleaning and preprocessing?,07_Data_Cleaning_and_Preprocessing.pdf
+Q010,What is exploratory data analysis and why is it useful?,08_Exploratory_Data_Analysis.pdf
+Q011,What role do statistics play in data analysis?,09_Statistics_for_Data_Analysis.pdf
+Q012,What are the important principles of data visualization?,10_Data_Visualization_Principles.pdf
+Q013,What are APIs and how do web services work?,11_APIs_and_Web_Services.pdf
+Q014,What is software testing and why is debugging important?,12_Software_Testing_and_Debugging.pdf
+Q015,What are the basic concepts of computer networking?,13_Computer_Networking_Basics.pdf
+Q016,What are the basic Linux commands and their uses?,14_Linux_and_Command_Line_Basics.pdf
+Q017,What is cloud computing and what are its main benefits?,15_Cloud_Computing_Fundamentals.pdf
+Q018,What are the common cybersecurity practices for data protection?,16_Cybersecurity_and_Data_Protection.pdf
+Q019,What is big data and how does distributed processing work?,17_Big_Data_and_Distributed_Processing.pdf
+Q020,Why is responsible machine learning important?,18_Responsible_Machine_Learning.pdf
+Q021,What is time series analysis and where is it used?,19_Time_Series_Analysis_Basics.pdf
+Q022,What is information retrieval and how do search systems work?,20_Information_Retrieval_and_Search.pdf
+Q023,How can historical data be used for stock price forecasting?,02_An LSTM-Based Approach to Stock Market Prediction Using Python.pdf
+Q024,How can machine learning approaches support real estate price forecasting?,04_Machine Learning Approaches For Real Estate Price Forecasting.pdf

@@ -129,33 +129,564 @@ Stacked LSTM architecture is chosen for
 prediction because it can effectively capture long-
 term depen
 Source: 02_An LSTM-Based Approach to Stock Market Prediction Using Python.pdf, Page: 2",02_An LSTM-Based Approach to Stock Market Prediction Using Python.pdf,"02_An LSTM-Based Approach to Stock Market Prediction Using Python.pdf, 02_An LSTM-Based Approach to Stock Market Prediction Using Python.pdf, 02_An LSTM-Based Approach to Stock Market Prediction Using Python.pdf"
-Q005,How many days ahead does the LSTM model forecast stock prices?,"layer LSTM models offer superior fit and higher 
-prediction accuracy compared to multilayer LSTM 
-models. 
+Q005,How are artificial neural networks used to estimate nuclear energy states?,"on and nuclear reactions. In this 
+study, the energies of the first 2+ excited states of even-even nuclei have been estimated by 
+using the artificial neural network (ANN) method [9]. The data has been borrowed from the 
+Pritychenko et al. [10] in which adopted values cover the Z = 2-104 region including 636 first 
+2+ energy states in the nuclidic chart. The results show that the ANN method is a quite useful 
+method for this type of estimation. Furthermore, the ANN estimated results are compared
+Source: 03_Nuclear physics aur ANN.pdf, Page: 3
+
+ission barrier heights [13], obtaining nuclear charge radii [14, 15], estimation 
+of beta decay energies [16] and alpha half-lives calculations of super-heavy nuclei [17]. Since 
+this method is successful in an understanding non-linear relationship between input and 
+output data, layered feed-forward ANN can be used to estimate generate first 2+ excited state 
+energy values in even-even nuclei.  
  
-This analysis underscores the importance of 
-leveraging appropriate machine learning 
-techniques and evaluation metrics to achieve 
-optimal performance in stock price prediction 
-models. 
-IV. REQUIREMENT AND ANALYSIS   
-A. Problem Definition: 
-Forecasting stock prices predicting its demanding and lot of 
-time and efforts. We create this project, "" Stock Price 
-Prediction,"" is designed si
+2. ARTIFICIAL NEURAL NETWORK (ANN) 
+The ANN method is a strong tool that is used when standard tec
+Source: 03_Nuclear physics aur ANN.pdf, Page: 3
+
+tical Physics 12 968 (1961) 
+[9] S Haykin Neural Networks: A Comprehensive Foundation. Prentice-Hall In. Englewood 
+Clifis NJ USA (1999) 
+[10] B Pritychenko, et al. Atomic Data and Nuclear Data Tables 107 1 (2016) 
+[11] T Bayram, et al. Annals of Nuclear Energy 63 172 (2014) 
+[12] R Utama, J Piekarewicz and H B Prosper Physical Review C 93 014311 (2016) 
+[13] S Akkoyun and T Bayram International Journal of Modern Physics E 23 1450064 
+(2014) 
+[14] S Akkoyun, et al. Journal of Physics G 40 055106
+Source: 03_Nuclear physics aur ANN.pdf, Page: 15",03_Nuclear physics aur ANN.pdf,"03_Nuclear physics aur ANN.pdf, 03_Nuclear physics aur ANN.pdf, 03_Nuclear physics aur ANN.pdf"
+Q006,What methods are used for machine learning approaches in real estate price forecasting?,"Machine Learning Approaches For Real Estate 
+Price Forecasting 
+ 
+Rahul Kumar Sharma  
+Sharda University 
+Greater Noida, Uttar Pradesh,  India 
+2023535901.rahul@pg.sharda.ac.in 
+Shivam Sharma 
+Sharda University 
+Greater Noida, Uttar Pradesh,  India 
+2023294880.shivam@pg.sharda.ac.in 
+Dr. Sharik Ahmad 
+Sharda University  
+Greater Noida, Uttar Pradesh,  India 
+sharik.ahmad@sharda.ac.in 
+Abstract— Using a variance decomposition method 
+from the University of Michigan's Survey of Consumers 
+based
+Source: 04_Machine Learning Approaches For Real Estate Price Forecasting.pdf, Page: 1
+
+. (2023). Housing price prediction using machine 
+learning algorithms: The case of Melbourne City, Australia. 
+Macquarie University, Sydney. [Available in uploaded PDF] 
+[7] Satish, G. N., Raghavendran, C. V., Rao, M. D. S., & 
+Srinivasulu, C. (2019). House price prediction using machine 
+learning. International Journal of Innovative Technology and 
+Exploring Engineering (IJITEE), 8(9), 717–720.  
+https://doi.org/10.35940/ijitee.I7849.078919:contentReferenc
+e[oaicite:6]{index=6}.  
+[8] Sukono, S
+Source: 04_Machine Learning Approaches For Real Estate Price Forecasting.pdf, Page: 6
+
+nd census regions. This stands 
+in contrast to earlier research on reasonable 
+expectations from VAR-based materials. Credit 
+circumstances and housing data allow us to estimate ex 
+post forecast mistakes and ex ante expectational errors 
+for households. 
+Keyword- House Price Prediction, (ML)Machine 
+Learning Approaches, Housing Market Analysis, 
+Predictive Modeling, Forecasting Algorithms, 
+XGBoost, Real Estate Valuation 
+ 
+I. INTRODUCTION 
+Housing prices evolve as consumers revise their expect
+Source: 04_Machine Learning Approaches For Real Estate Price Forecasting.pdf, Page: 1",04_Machine Learning Approaches For Real Estate Price Forecasting.pdf,"04_Machine Learning Approaches For Real Estate Price Forecasting.pdf, 04_Machine Learning Approaches For Real Estate Price Forecasting.pdf, 04_Machine Learning Approaches For Real Estate Price Forecasting.pdf"
+Q007,What are the fundamental concepts of Python programming?,"RAG Answer Quality Lab | Educational Study Series Page 1
+RESEARCH & STUDY SERIES
+Python Programming Fundamentals
+A structured educational study paper
+ABSTRACT
+A structured study guide to core Python concepts, program design, reusable code, and practical
+development workflows. This paper introduces key concepts, explains practical methods, discusses common
+limitations, and outlines responsible practices for learners and practitioners.
+Keywords: python, programming, fundamentals
+Prepared for indep
+Source: 05_Python_Programming_Fundamentals.pdf, Page: 1
+
+RAG Answer Quality Lab | Educational Study Series Page 2
+1. Language foundations and execution
+Python Programming Fundamentals — Chapter 1
+Python is a high-level, interpreted programming language designed around readable syntax and a broad
+standard library. A Python program is typically executed by an interpreter, which reads source code,
+compiles it to bytecode, and runs that bytecode in a virtual machine. This model makes development
+convenient, although performance and deployment characterist
+Source: 05_Python_Programming_Fundamentals.pdf, Page: 2
+
+RAG Answer Quality Lab | Educational Study Series Page 7
+6. Program design and maintainability
+Python Programming Fundamentals — Chapter 6
+Maintainable programs use meaningful names, small functions, consistent formatting, and explicit interfaces.
+Comments are most valuable when they explain a decision or non-obvious constraint; they should not merely
+repeat the code. Type hints can document expected inputs and outputs and help static analysis tools identify
+mistakes.
+Testing verifies expected b
+Source: 05_Python_Programming_Fundamentals.pdf, Page: 7",05_Python_Programming_Fundamentals.pdf,"05_Python_Programming_Fundamentals.pdf, 05_Python_Programming_Fundamentals.pdf, 05_Python_Programming_Fundamentals.pdf"
+Q008,What are relational databases and how does SQL work with them?,"RAG Answer Quality Lab | Educational Study Series Page 2
+1. Relational database concepts
+SQL and Relational Databases — Chapter 1
+A relational database stores information in relations commonly presented as tables. Each row represents an
+entity or event, and each column describes an attribute. A schema defines tables, data types, constraints, and
+relationships. A primary key uniquely identifies a row; a foreign key references a key in another table. These
+constraints make relationships explicit a
+Source: 06_SQL_and_Relational_Databases.pdf, Page: 2
+
+RAG Answer Quality Lab | Educational Study Series Page 1
+RESEARCH & STUDY SERIES
+SQL and Relational Databases
+A structured educational study paper
+ABSTRACT
+A practical academic guide to relational data modelling, SQL querying, integrity, transactions, and
+database performance. This paper introduces key concepts, explains practical methods, discusses common
+limitations, and outlines responsible practices for learners and practitioners.
+Keywords: sql, ,, relational, databases
+Prepared for independ
+Source: 06_SQL_and_Relational_Databases.pdf, Page: 1
+
+e. These
+constraints make relationships explicit and help prevent orphaned or inconsistent records.
+Database management systems provide controlled access to stored data, concurrency management, recovery,
+and query execution. SQL is the standard language used to define, manipulate, and query relational data,
+although individual database products differ in syntax and features.
+Source: 06_SQL_and_Relational_Databases.pdf, Page: 2",06_SQL_and_Relational_Databases.pdf,"06_SQL_and_Relational_Databases.pdf, 06_SQL_and_Relational_Databases.pdf, 06_SQL_and_Relational_Databases.pdf"
+Q009,What are the main steps involved in data cleaning and preprocessing?,"RAG Answer Quality Lab | Educational Study Series Page 2
+1. Data quality and profiling
+Data Cleaning and Preprocessing — Chapter 1
+Data cleaning is the systematic process of detecting and addressing quality problems before analysis or
+modelling. Typical issues include missing fields, duplicate records, inconsistent categories, invalid dates,
+impossible measurements, and mixed units. Poor-quality input can produce misleading statistics and
+unreliable models even when the later algorithms are impl
+Source: 07_Data_Cleaning_and_Preprocessing.pdf, Page: 2
+
+RAG Answer Quality Lab | Educational Study Series Page 1
+RESEARCH & STUDY SERIES
+Data Cleaning and Preprocessing
+A structured educational study paper
+ABSTRACT
+A study text on data quality assessment, missing values, inconsistent records, transformations, and
+reproducible preparation pipelines. This paper introduces key concepts, explains practical methods,
+discusses common limitations, and outlines responsible practices for learners and practitioners.
+Keywords: data, cleaning, ,, preprocessing
+P
+Source: 07_Data_Cleaning_and_Preprocessing.pdf, Page: 1
+
+RAG Answer Quality Lab | Educational Study Series Page 7
+6. Reproducible validation pipelines
+Data Cleaning and Preprocessing — Chapter 6
+A reproducible cleaning pipeline separates source data from transformed outputs and records each operation.
+Validation rules can check required columns, allowed categories, ranges, uniqueness, referential integrity,
+and expected row counts. Failed checks should create actionable messages rather than silently dropping data.
+Version control for code, configurati
+Source: 07_Data_Cleaning_and_Preprocessing.pdf, Page: 7",07_Data_Cleaning_and_Preprocessing.pdf,"07_Data_Cleaning_and_Preprocessing.pdf, 07_Data_Cleaning_and_Preprocessing.pdf, 07_Data_Cleaning_and_Preprocessing.pdf"
+Q010,What is exploratory data analysis and why is it useful?,".
+Keywords: exploratory, data, analysis
+Prepared for independent study and document-retrieval evaluation.
+Source: 08_Exploratory_Data_Analysis.pdf, Page: 1
+
+RAG Answer Quality Lab | Educational Study Series Page 2
+1. Purpose and workflow of EDA
+Exploratory Data Analysis — Chapter 1
+Exploratory Data Analysis (EDA) is used to understand the structure and limitations of a dataset before
+formal modelling. It helps analysts discover patterns, identify errors, form hypotheses, and decide which
+methods may be appropriate. EDA is iterative: an initial plot may reveal a data-quality issue that requires
+cleaning, after which the analysis is repeated.
+A useful
+Source: 08_Exploratory_Data_Analysis.pdf, Page: 2
+
+s. Use consistent definitions, indicate stale data, and
+distinguish alerts from descriptive indicators. Good visualization is a combination of analytical accuracy,
+visual clarity, accessibility, and honest communication.
+Study review
+Review the definitions and practical implications in this chapter. Try to explain the key ideas in your own
+words, identify one real-world example, and note one limitation or risk that should be considered before
+applying the method.
+Source: 10_Data_Visualization_Principles.pdf, Page: 7",08_Exploratory_Data_Analysis.pdf,"08_Exploratory_Data_Analysis.pdf, 08_Exploratory_Data_Analysis.pdf, 10_Data_Visualization_Principles.pdf"
+Q011,What role do statistics play in data analysis?,"RAG Answer Quality Lab | Educational Study Series Page 2
+1. Describing data
+Statistics for Data Analysis — Chapter 1
+Statistics provides tools for describing data and reasoning under uncertainty. Descriptive statistics summarize
+observed values, while inferential statistics use sample data to draw conclusions about a broader population.
+The distinction matters because a summary of a dataset does not automatically generalize beyond the
+observations collected.
+The mean is sensitive to extreme valu
+Source: 09_Statistics_for_Data_Analysis.pdf, Page: 2
+
+the variables, their types, the unit of analysis, and the comparison that
+matters. Decide whether the goal is to show a trend, distribution, relationship, ranking, or composition.
+Source: 10_Data_Visualization_Principles.pdf, Page: 2
+
+RAG Answer Quality Lab | Educational Study Series Page 1
+RESEARCH & STUDY SERIES
+Statistics for Data Analysis
+A structured educational study paper
+ABSTRACT
+A study guide covering descriptive statistics, probability, sampling, estimation, hypothesis tests, and
+practical interpretation. This paper introduces key concepts, explains practical methods, discusses common
+limitations, and outlines responsible practices for learners and practitioners.
+Keywords: statistics, for, data, analysis
+Prepared fo
+Source: 09_Statistics_for_Data_Analysis.pdf, Page: 1",09_Statistics_for_Data_Analysis.pdf,"09_Statistics_for_Data_Analysis.pdf, 10_Data_Visualization_Principles.pdf, 09_Statistics_for_Data_Analysis.pdf"
+Q012,What are the important principles of data visualization?,"s. Use consistent definitions, indicate stale data, and
+distinguish alerts from descriptive indicators. Good visualization is a combination of analytical accuracy,
+visual clarity, accessibility, and honest communication.
+Study review
+Review the definitions and practical implications in this chapter. Try to explain the key ideas in your own
+words, identify one real-world example, and note one limitation or risk that should be considered before
+applying the method.
+Source: 10_Data_Visualization_Principles.pdf, Page: 7
+
+RAG Answer Quality Lab | Educational Study Series Page 1
+RESEARCH & STUDY SERIES
+Data Visualization Principles
+A structured educational study paper
+ABSTRACT
+A practical text on chart selection, visual perception, accessible design, uncertainty, and truthful
+communication of data. This paper introduces key concepts, explains practical methods, discusses common
+limitations, and outlines responsible practices for learners and practitioners.
+Keywords: data, visualization, principles
+Prepared for ind
+Source: 10_Data_Visualization_Principles.pdf, Page: 1
+
+RAG Answer Quality Lab | Educational Study Series Page 2
+1. Purpose and audience
+Data Visualization Principles — Chapter 1
+Data visualization translates data into visual form so people can compare values, see patterns, and
+communicate evidence. A chart should begin with a question and an audience. A dashboard for operational
+monitoring has different needs from a scientific figure or a public information graphic.
+Before choosing a chart, identify the variables, their types, the unit of analysis,
+Source: 10_Data_Visualization_Principles.pdf, Page: 2",10_Data_Visualization_Principles.pdf,"10_Data_Visualization_Principles.pdf, 10_Data_Visualization_Principles.pdf, 10_Data_Visualization_Principles.pdf"
+Q013,What are APIs and how do web services work?,"RAG Answer Quality Lab | Educational Study Series Page 2
+1. API concepts and architectural styles
+APIs and Web Services — Chapter 1
+An Application Programming Interface (API) defines how one software component requests services or data
+from another. Web APIs commonly use HTTP and exchange representations such as JSON. APIs allow
+applications to be separated into components that can evolve independently when their contracts remain
+stable.
+REST is an architectural style often used for resource-ori
+Source: 11_APIs_and_Web_Services.pdf, Page: 2
+
+RAG Answer Quality Lab | Educational Study Series Page 1
+RESEARCH & STUDY SERIES
+APIs and Web Services
+A structured educational study paper
+ABSTRACT
+A study text explaining API design, HTTP, JSON, authentication, reliability, documentation, and secure
+integration. This paper introduces key concepts, explains practical methods, discusses common limitations,
+and outlines responsible practices for learners and practitioners.
+Keywords: apis, ,, web, services
+Prepared for independent study and docume
+Source: 11_APIs_and_Web_Services.pdf, Page: 1
+
+RAG Answer Quality Lab | Educational Study Series Page 4
+3. Resource design and JSON
+APIs and Web Services — Chapter 3
+Resource-oriented APIs use stable identifiers and predictable paths. JSON represents objects, arrays, strings,
+numbers, booleans, and null. Request validation should check required fields, types, allowed values, and
+business rules before processing.
+API contracts document endpoints, methods, parameters, schemas, status codes, authentication, and
+examples. Versioning policies hel
+Source: 11_APIs_and_Web_Services.pdf, Page: 4",11_APIs_and_Web_Services.pdf,"11_APIs_and_Web_Services.pdf, 11_APIs_and_Web_Services.pdf, 11_APIs_and_Web_Services.pdf"
+Q014,What is software testing and why is debugging important?,"RAG Answer Quality Lab | Educational Study Series Page 1
+RESEARCH & STUDY SERIES
+Software Testing and Debugging
+A structured educational study paper
+ABSTRACT
+A structured guide to software quality, test design, debugging methods, automation, and maintainable
+delivery practices. This paper introduces key concepts, explains practical methods, discusses common
+limitations, and outlines responsible practices for learners and practitioners.
+Keywords: software, testing, ,, debugging
+Prepared for indep
+Source: 12_Software_Testing_and_Debugging.pdf, Page: 1
+
+RAG Answer Quality Lab | Educational Study Series Page 2
+1. Quality and testing foundations
+Software Testing and Debugging — Chapter 1
+Software testing provides evidence about whether a system behaves as expected. Testing cannot prove the
+absence of every defect, but well-designed tests reduce uncertainty and reveal problems before users
+encounter them. Quality includes correctness, reliability, security, usability, performance, and
+maintainability.
+Testing should be planned around risks and req
+Source: 12_Software_Testing_and_Debugging.pdf, Page: 2
+
+RAG Answer Quality Lab | Educational Study Series Page 3
+2. Unit and integration tests
+Software Testing and Debugging — Chapter 2
+Unit tests examine small components in isolation, such as a function or class. They should be fast,
+deterministic, and focused on observable behaviour. Integration tests examine interactions among modules,
+databases, files, or external services. End-to-end tests exercise a complete user journey through the system.
+Mocks and stubs can replace dependencies, but excessiv
+Source: 12_Software_Testing_and_Debugging.pdf, Page: 3",12_Software_Testing_and_Debugging.pdf,"12_Software_Testing_and_Debugging.pdf, 12_Software_Testing_and_Debugging.pdf, 12_Software_Testing_and_Debugging.pdf"
+Q015,What are the basic concepts of computer networking?,"RAG Answer Quality Lab | Educational Study Series Page 1
+RESEARCH & STUDY SERIES
+Computer Networking Basics
+A structured educational study paper
+ABSTRACT
+An introductory textbook-style overview of network models, addressing, routing, transport protocols, web
+communication, and troubleshooting. This paper introduces key concepts, explains practical methods,
+discusses common limitations, and outlines responsible practices for learners and practitioners.
+Keywords: computer, networking, basics
+Prepa
+Source: 13_Computer_Networking_Basics.pdf, Page: 1
+
+RAG Answer Quality Lab | Educational Study Series Page 2
+1. Network models and topologies
+Computer Networking Basics — Chapter 1
+A computer network connects devices so they can exchange data and share resources. Networks may be
+local, wide-area, wireless, or virtual. Topology describes how devices and links are arranged; common
+designs include star, mesh, and bus-like structures.
+Layered models divide communication into responsibilities. The OSI model is a conceptual seven-layer
+framework, while
+Source: 13_Computer_Networking_Basics.pdf, Page: 2
+
+RAG Answer Quality Lab | Educational Study Series Page 3
+2. Addressing and subnet concepts
+Computer Networking Basics — Chapter 2
+An IP address identifies an interface within an IP network. IPv4 uses 32-bit addresses, while IPv6 uses
+128-bit addresses. A subnet prefix identifies the network portion of an address. Subnetting divides address
+space into smaller networks and supports routing and administration.
+A default gateway forwards traffic destined for other networks. Private address ranges ar
+Source: 13_Computer_Networking_Basics.pdf, Page: 3",13_Computer_Networking_Basics.pdf,"13_Computer_Networking_Basics.pdf, 13_Computer_Networking_Basics.pdf, 13_Computer_Networking_Basics.pdf"
+Q016,What are the basic Linux commands and their uses?,"RAG Answer Quality Lab | Educational Study Series Page 2
+1. Linux environment and shell
+Linux and Command Line Basics — Chapter 1
+Linux is an operating system family widely used on servers, development systems, cloud platforms, and
+embedded devices. Users interact through graphical tools or a command-line shell. The shell reads
+commands, expands variables and patterns, and starts programs.
+A terminal provides an interface to the shell. Commands typically accept options and arguments. The manual
+Source: 14_Linux_and_Command_Line_Basics.pdf, Page: 2
+
+RAG Answer Quality Lab | Educational Study Series Page 1
+RESEARCH & STUDY SERIES
+Linux and Command Line Basics
+A structured educational study paper
+ABSTRACT
+A practical study guide to Linux filesystems, shell commands, permissions, processes, scripting, and safe
+administration. This paper introduces key concepts, explains practical methods, discusses common
+limitations, and outlines responsible practices for learners and practitioners.
+Keywords: linux, ,, comm,, line, basics
+Prepared for indepen
+Source: 14_Linux_and_Command_Line_Basics.pdf, Page: 1
+
+RAG Answer Quality Lab | Educational Study Series Page 7
+6. Safe operational practices
+Linux and Command Line Basics — Chapter 6
+Operational safety begins with understanding the current user, directory, permissions, and command effects.
+Review destructive commands carefully, especially recursive deletion and commands run with elevated
+privileges. Back up important configuration before editing it.
+Use package managers for software installation where possible, keep systems patched, protect SSH acc
+Source: 14_Linux_and_Command_Line_Basics.pdf, Page: 7",14_Linux_and_Command_Line_Basics.pdf,"14_Linux_and_Command_Line_Basics.pdf, 14_Linux_and_Command_Line_Basics.pdf, 14_Linux_and_Command_Line_Basics.pdf"
+Q017,What is cloud computing and what are its main benefits?,"RAG Answer Quality Lab | Educational Study Series Page 2
+1. Cloud computing characteristics
+Cloud Computing Fundamentals — Chapter 1
+Cloud computing provides configurable computing resources over a network, often with on-demand
+provisioning and usage-based billing. Resources may include virtual machines, containers, object storage,
+managed databases, networking, and analytics services.
+Cloud platforms can reduce the time required to provision infrastructure, but they do not remove the need for
+a
+Source: 15_Cloud_Computing_Fundamentals.pdf, Page: 2
+
+RAG Answer Quality Lab | Educational Study Series Page 1
+RESEARCH & STUDY SERIES
+Cloud Computing Fundamentals
+A structured educational study paper
+ABSTRACT
+A foundational study text on cloud service models, architecture, scaling, resilience, security, and cost
+governance. This paper introduces key concepts, explains practical methods, discusses common limitations,
+and outlines responsible practices for learners and practitioners.
+Keywords: cloud, computing, fundamentals
+Prepared for independent
+Source: 15_Cloud_Computing_Fundamentals.pdf, Page: 1
+
+RAG Answer Quality Lab | Educational Study Series Page 7
+6. Cost management and governance
+Cloud Computing Fundamentals — Chapter 6
+Cloud costs arise from compute time, storage, network transfer, managed services, support, and licensing.
+Resources that are provisioned but unused can continue to incur charges. Budgets, alerts, tagging,
+rightsizing, and scheduled shutdowns help control spending.
+Governance defines who can create resources, which regions and services are permitted, how data is
+prot
+Source: 15_Cloud_Computing_Fundamentals.pdf, Page: 7",15_Cloud_Computing_Fundamentals.pdf,"15_Cloud_Computing_Fundamentals.pdf, 15_Cloud_Computing_Fundamentals.pdf, 15_Cloud_Computing_Fundamentals.pdf"
+Q018,What are the common cybersecurity practices for data protection?,"RAG Answer Quality Lab | Educational Study Series Page 1
+RESEARCH & STUDY SERIES
+Cybersecurity and Data Protection
+A structured educational study paper
+ABSTRACT
+A study guide to security principles, threats, access control, cryptography, privacy, incident response, and
+organizational practice. This paper introduces key concepts, explains practical methods, discusses common
+limitations, and outlines responsible practices for learners and practitioners.
+Keywords: cybersecurity, ,, data, protection
+Source: 16_Cybersecurity_and_Data_Protection.pdf, Page: 1
+
+RAG Answer Quality Lab | Educational Study Series Page 6
+5. Privacy and data protection
+Cybersecurity and Data Protection — Chapter 5
+Data protection begins with understanding what information is collected, why it is needed, who can access it,
+where it is stored, and how long it is retained. Data minimization reduces unnecessary exposure. Sensitive
+data should be protected through access controls, encryption, logging, and secure disposal.
+Privacy obligations vary by jurisdiction and context. Org
+Source: 16_Cybersecurity_and_Data_Protection.pdf, Page: 6
+
+ation, encryption, secure secrets management,
+network restrictions, patching, and audit logs. Data classification and retention rules should guide storage
+locations and access. Misconfiguration is a common source of exposure.
+Source: 15_Cloud_Computing_Fundamentals.pdf, Page: 6",16_Cybersecurity_and_Data_Protection.pdf,"16_Cybersecurity_and_Data_Protection.pdf, 16_Cybersecurity_and_Data_Protection.pdf, 15_Cloud_Computing_Fundamentals.pdf"
+Q019,What is big data and how does distributed processing work?,"RAG Answer Quality Lab | Educational Study Series Page 2
+1. Motivation and characteristics of big data
+Big Data and Distributed Processing — Chapter 1
+Big data describes datasets or workloads whose scale, speed, or complexity requires specialized storage and
+processing approaches. Volume, velocity, and variety are commonly used dimensions, although data quality
+and governance are equally important.
+A distributed system uses multiple computers to store or process data. Distribution can increase c
+Source: 17_Big_Data_and_Distributed_Processing.pdf, Page: 2
+
+RAG Answer Quality Lab | Educational Study Series Page 1
+RESEARCH & STUDY SERIES
+Big Data and Distributed Processing
+A structured educational study paper
+ABSTRACT
+An educational text on distributed data systems, partitioning, MapReduce, Spark, streaming, and
+operational trade-offs. This paper introduces key concepts, explains practical methods, discusses common
+limitations, and outlines responsible practices for learners and practitioners.
+Keywords: big, data, ,, distributed, processing
+Prepared
+Source: 17_Big_Data_and_Distributed_Processing.pdf, Page: 1
+
+RAG Answer Quality Lab | Educational Study Series Page 3
+2. Distributed system fundamentals
+Big Data and Distributed Processing — Chapter 2
+Partitioning divides a dataset across machines so work can be performed in parallel. Replication stores copies
+to improve availability or read capacity. A coordinator or scheduler assigns tasks and monitors execution.
+Data locality can reduce network transfer by moving computation close to stored data.
+Distributed systems must handle partial failure: one nod
+Source: 17_Big_Data_and_Distributed_Processing.pdf, Page: 3",17_Big_Data_and_Distributed_Processing.pdf,"17_Big_Data_and_Distributed_Processing.pdf, 17_Big_Data_and_Distributed_Processing.pdf, 17_Big_Data_and_Distributed_Processing.pdf"
+Q020,Why is responsible machine learning important?,"RAG Answer Quality Lab | Educational Study Series Page 2
+1. Defining intended use and risk
+Responsible Machine Learning — Chapter 1
+Responsible machine learning considers how models affect people, organizations, and society throughout the
+model lifecycle. The intended use should be defined before model selection, including who uses the output,
+who may be affected, and what decisions depend on it.
+Risk assessment should consider the severity and reversibility of errors, the availability of human
+Source: 18_Responsible_Machine_Learning.pdf, Page: 2
+
+RAG Answer Quality Lab | Educational Study Series Page 1
+RESEARCH & STUDY SERIES
+Responsible Machine Learning
+A structured educational study paper
+ABSTRACT
+A research-style study text on responsible model development, data bias, evaluation, transparency,
+deployment, and monitoring. This paper introduces key concepts, explains practical methods, discusses
+common limitations, and outlines responsible practices for learners and practitioners.
+Keywords: responsible, machine, learning
+Prepared for in
+Source: 18_Responsible_Machine_Learning.pdf, Page: 1
+
+RAG Answer Quality Lab | Educational Study Series Page 7
+6. Monitoring and lifecycle governance
+Responsible Machine Learning — Chapter 6
+Model behaviour can change as input data, user behaviour, or external conditions evolve. Monitor data drift,
+prediction distributions, error rates, subgroup outcomes, latency, and user feedback. Monitoring plans should
+define thresholds and who is responsible for investigating alerts.
+Retraining is not automatically the correct response to every change. First i
+Source: 18_Responsible_Machine_Learning.pdf, Page: 7",18_Responsible_Machine_Learning.pdf,"18_Responsible_Machine_Learning.pdf, 18_Responsible_Machine_Learning.pdf, 18_Responsible_Machine_Learning.pdf"
+Q021,What is time series analysis and where is it used?,"RAG Answer Quality Lab | Educational Study Series Page 2
+1. Time-indexed data and structure
+Time Series Analysis Basics — Chapter 1
+A time series is a sequence of observations indexed by time. Examples include daily sales, hourly energy use,
+sensor measurements, and monthly economic indicators. The time index is part of the data meaning;
+observations cannot generally be shuffled without losing temporal structure.
+Before analysis, inspect the frequency, time zone, missing intervals, duplicate tim
+Source: 19_Time_Series_Analysis_Basics.pdf, Page: 2
+
+RAG Answer Quality Lab | Educational Study Series Page 1
+RESEARCH & STUDY SERIES
+Time Series Analysis Basics
+A structured educational study paper
+ABSTRACT
+A textbook-style introduction to temporal data, trend and seasonality, decomposition, forecasting, and
+evaluation. This paper introduces key concepts, explains practical methods, discusses common limitations,
+and outlines responsible practices for learners and practitioners.
+Keywords: time, series, analysis, basics
+Prepared for independent stu
+Source: 19_Time_Series_Analysis_Basics.pdf, Page: 1
+
+RAG Answer Quality Lab | Educational Study Series Page 5
+4. Forecasting approaches
+Time Series Analysis Basics — Chapter 4
+Forecasting methods range from simple baselines to statistical and machine-learning models. Naive forecasts
+use the latest value; seasonal naive forecasts use the value from the corresponding prior season. Moving
+averages smooth short-term variation, while exponential smoothing gives greater weight to recent
+observations.
+ARIMA-family models represent relationships involving
+Source: 19_Time_Series_Analysis_Basics.pdf, Page: 5",19_Time_Series_Analysis_Basics.pdf,"19_Time_Series_Analysis_Basics.pdf, 19_Time_Series_Analysis_Basics.pdf, 19_Time_Series_Analysis_Basics.pdf"
+Q022,What is information retrieval and how do search systems work?,"RAG Answer Quality Lab | Educational Study Series Page 2
+1. Information needs and indexing
+Information Retrieval and Search — Chapter 1
+Information retrieval is the process of finding documents or passages that are relevant to a user's information
+need. A search system typically transforms documents into an index and transforms a query into a
+representation that can be matched against that index.
+The quality of retrieval depends on document parsing, tokenization, metadata, query interpretation,
+Source: 20_Information_Retrieval_and_Search.pdf, Page: 2
+
+RAG Answer Quality Lab | Educational Study Series Page 1
+RESEARCH & STUDY SERIES
+Information Retrieval and Search
+A structured educational study paper
+ABSTRACT
+An academic study guide to search systems, lexical and semantic retrieval, ranking, evaluation metrics, and
+retrieval-augmented applications. This paper introduces key concepts, explains practical methods, discusses
+common limitations, and outlines responsible practices for learners and practitioners.
+Keywords: information, retrieval, ,,
+Source: 20_Information_Retrieval_and_Search.pdf, Page: 1
+
+RAG Answer Quality Lab | Educational Study Series Page 5
+4. Ranking and hybrid retrieval
+Information Retrieval and Search — Chapter 4
+Ranking orders candidate documents by estimated relevance. A two-stage system may first retrieve a broad
+candidate set and then rerank it with a more detailed model. Hybrid retrieval combines lexical and semantic
+scores, potentially improving coverage across different query types.
+Chunking determines the units indexed by the system. Small chunks improve focus but
+Source: 20_Information_Retrieval_and_Search.pdf, Page: 5",20_Information_Retrieval_and_Search.pdf,"20_Information_Retrieval_and_Search.pdf, 20_Information_Retrieval_and_Search.pdf, 20_Information_Retrieval_and_Search.pdf"
+Q023,How can historical data be used for stock price forecasting?,"roject, "" Stock Price 
+Prediction,"" is designed simply the task users to check 
+market trends and stock price make prediction from the 
+comfort their homes. This making stock price 
+analysis/forecasting approachable and available to group of 
+people 
+B. Requirements Specification: 
+Technical Requirements- 
+ Machine Learning 
+ 
+ Machine learning is essential for 
+implementing the algorithms in the 
+model. 
+ This project goals is develop a 
+systems to collect data and handle 
+user inputs. 
+ We
 Source: 02_An LSTM-Based Approach to Stock Market Prediction Using Python.pdf, Page: 3
 
-VI.  RESULTS 
-To evaluate the predictive capabilities of the LSTM-based 
-stock prediction model both unknown datasets were used 
-after the model was trained using historical stock data.  The 
-results indicated that the model successfully learned time-
-series patterns and made reasonably accurate predicted 
-future stock values.  With the selected stock symbols, the 
-application generated real-time and predicted price charts 
-and displayed accuracy numbers based on accepted 
-evaluation algor
-Source: 02_An LSTM-Based Approach to Stock Market Prediction Using Python.pdf, Page: 7
+technical analysis. we show that the method 
+has a common weakness and produces little 
+informational value. One of the largest activity in 
+finance is stock trading. The process of forecast how to 
+the predict future price and other assets listed on a 
+stock market exchange is called stock market 
+prediction. When predicting stocks, most stock 
+brokers use depends on apply technical, fundamental 
+or time-series techniques/analysis . The stock market 
+is predicted using the programming language
+Source: 02_An LSTM-Based Approach to Stock Market Prediction Using Python.pdf, Page: 1
 
 ecause it can effectively capture long-
 term dependencies in data, thereby enhancing 
@@ -170,3 +701,49 @@ based on the learned patterns and dependencies.
 An introduce a Stock Market Prediction Using 
 LSTM Recurrent Neura
 Source: 02_An LSTM-Based Approach to Stock Market Prediction Using Python.pdf, Page: 2",02_An LSTM-Based Approach to Stock Market Prediction Using Python.pdf,"02_An LSTM-Based Approach to Stock Market Prediction Using Python.pdf, 02_An LSTM-Based Approach to Stock Market Prediction Using Python.pdf, 02_An LSTM-Based Approach to Stock Market Prediction Using Python.pdf"
+Q024,How can machine learning approaches support real estate price forecasting?,"Machine Learning Approaches For Real Estate 
+Price Forecasting 
+ 
+Rahul Kumar Sharma  
+Sharda University 
+Greater Noida, Uttar Pradesh,  India 
+2023535901.rahul@pg.sharda.ac.in 
+Shivam Sharma 
+Sharda University 
+Greater Noida, Uttar Pradesh,  India 
+2023294880.shivam@pg.sharda.ac.in 
+Dr. Sharik Ahmad 
+Sharda University  
+Greater Noida, Uttar Pradesh,  India 
+sharik.ahmad@sharda.ac.in 
+Abstract— Using a variance decomposition method 
+from the University of Michigan's Survey of Consumers 
+based
+Source: 04_Machine Learning Approaches For Real Estate Price Forecasting.pdf, Page: 1
+
+. (2023). Housing price prediction using machine 
+learning algorithms: The case of Melbourne City, Australia. 
+Macquarie University, Sydney. [Available in uploaded PDF] 
+[7] Satish, G. N., Raghavendran, C. V., Rao, M. D. S., & 
+Srinivasulu, C. (2019). House price prediction using machine 
+learning. International Journal of Innovative Technology and 
+Exploring Engineering (IJITEE), 8(9), 717–720.  
+https://doi.org/10.35940/ijitee.I7849.078919:contentReferenc
+e[oaicite:6]{index=6}.  
+[8] Sukono, S
+Source: 04_Machine Learning Approaches For Real Estate Price Forecasting.pdf, Page: 6
+
+nd census regions. This stands 
+in contrast to earlier research on reasonable 
+expectations from VAR-based materials. Credit 
+circumstances and housing data allow us to estimate ex 
+post forecast mistakes and ex ante expectational errors 
+for households. 
+Keyword- House Price Prediction, (ML)Machine 
+Learning Approaches, Housing Market Analysis, 
+Predictive Modeling, Forecasting Algorithms, 
+XGBoost, Real Estate Valuation 
+ 
+I. INTRODUCTION 
+Housing prices evolve as consumers revise their expect
+Source: 04_Machine Learning Approaches For Real Estate Price Forecasting.pdf, Page: 1",04_Machine Learning Approaches For Real Estate Price Forecasting.pdf,"04_Machine Learning Approaches For Real Estate Price Forecasting.pdf, 04_Machine Learning Approaches For Real Estate Price Forecasting.pdf, 04_Machine Learning Approaches For Real Estate Price Forecasting.pdf"
